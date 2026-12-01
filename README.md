@@ -12,15 +12,15 @@ x install trivy
 
 ## Code insight
 
-Total: **458,705** lines of code across **2258** files in the top 5 languages.
+Total: **459,231** lines of code across **2264** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Go | 256,464 | 11,767 | 27,292 | 1657 |
+| Go | 256,710 | 11,837 | 27,304 | 1657 |
 | Json | 176,640 | 0 | 5 | 259 |
 | Svg | 9,742 | 6 | 0 | 6 |
 | Yaml | 8,963 | 196 | 609 | 240 |
-| Xml | 2,343 | 2 | 364 | 96 |
+| Xml | 2,623 | 18 | 388 | 102 |
 
 ## OpenSSF Scorecard
 
@@ -49,27 +49,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-31 | 0 | 47 | 81 | 20 | 22 | 0 |
-| last60d | 2026-10-01 | 0 | 108 | 114 | 33 | 31 | 0 |
-| 90d | 2026-09-01 | 0 | 157 | 128 | 44 | 36 | 0 |
-| last180d | 2026-06-03 | 0 | 293 | 144 | 88 | 38 | 0 |
-| 360d | 2025-12-05 | 0 | 535 | 152 | 178 | 51 | 0 |
-| last720d | 2024-12-10 | 0 | 1172 | 152 | 424 | 82 | 0 |
-
-## Distribution status
-
-Reported by **150** distros on [repology.org](https://repology.org/project/trivy). **16** are ✅ on the latest upstream release, **28** are ⚠️ on an older version.
-
-| Distro | Version | Status |
-|--------|---------|--------|
-| Debian unstable | `0.76.1` | ⚠️ outdated |
-| Arch | `0.76.2` | ✅ latest |
-| Homebrew | `0.76.2` | ✅ latest |
-| Fedora rawhide | `0.69.3` | ⚠️ outdated |
-| Nix unstable | `0.76.2` | ✅ latest |
-| Void | `0.75.0` | ⚠️ outdated |
-| Alpine edge | `0.76.2` | ✅ latest |
-| openSUSE Tumbleweed | `0.76.2` | ✅ latest |
+| 30d | 2026-11-01 | 0 | 49 | 92 | 21 | 28 | 0 |
+| last60d | 2026-10-02 | 0 | 112 | 121 | 34 | 36 | 0 |
+| 90d | 2026-09-02 | 0 | 159 | 138 | 45 | 41 | 0 |
+| last180d | 2026-06-04 | 0 | 291 | 154 | 88 | 43 | 0 |
+| 360d | 2025-12-06 | 0 | 538 | 162 | 180 | 56 | 0 |
+| last720d | 2024-12-11 | 0 | 1175 | 162 | 426 | 85 | 0 |
 
 ## Improve this data
 
@@ -80,4 +65,4 @@ Install metadata for trivy lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261130.yml` · 2026-11-30T09:21:26Z._
+_Snapshot: `data/card/261201.yml` · 2026-12-01T19:14:39Z._
