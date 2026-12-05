@@ -49,12 +49,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-04 | 0 | 50 | 87 | 24 | 29 | 0 |
-| last60d | 2026-10-05 | 0 | 117 | 118 | 39 | 37 | 0 |
-| 90d | 2026-09-05 | 0 | 161 | 134 | 48 | 41 | 0 |
-| last180d | 2026-06-07 | 0 | 294 | 152 | 92 | 44 | 0 |
-| 360d | 2025-12-09 | 0 | 540 | 160 | 179 | 56 | 0 |
-| last720d | 2024-12-14 | 0 | 1178 | 160 | 427 | 85 | 0 |
+| 30d | 2026-11-05 | 0 | 42 | 87 | 22 | 28 | 0 |
+| last60d | 2026-10-06 | 0 | 115 | 122 | 40 | 34 | 0 |
+| 90d | 2026-09-06 | 0 | 161 | 138 | 49 | 40 | 0 |
+| last180d | 2026-06-08 | 0 | 290 | 156 | 92 | 43 | 0 |
+| 360d | 2025-12-10 | 0 | 539 | 164 | 181 | 54 | 0 |
+| last720d | 2024-12-15 | 0 | 1177 | 164 | 428 | 83 | 0 |
 
 ## Improve this data
 
@@ -65,4 +65,4 @@ Install metadata for trivy lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261204.yml` · 2026-12-04T03:48:38Z._
+_Snapshot: `data/card/261205.yml` · 2026-12-05T09:29:05Z._
