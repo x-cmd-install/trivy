@@ -2,8 +2,8 @@
   subrepo: secops
   binname: trivy
   visiblename: trivy
-  version: 0.62.0
-  origversion: 0.62.0-1~ops2deb
+  version: 0.76.0
+  origversion: 0.76.0-1~ops2deb
   status: legacy
   maintainers:
     - ops2deb@upciti.com
@@ -11,8 +11,8 @@
   subrepo: secops
   binname: trivy
   visiblename: trivy
-  version: 0.61.1
-  origversion: 0.61.1-1~ops2deb
+  version: 0.75.0
+  origversion: 0.75.0-1~ops2deb
   status: legacy
   maintainers:
     - ops2deb@upciti.com
@@ -20,8 +20,8 @@
   subrepo: secops
   binname: trivy
   visiblename: trivy
-  version: 0.61.0
-  origversion: 0.61.0-1~ops2deb
+  version: 0.74.0
+  origversion: 0.74.0-1~ops2deb
   status: legacy
   maintainers:
     - ops2deb@upciti.com
@@ -29,8 +29,8 @@
   subrepo: secops
   binname: trivy
   visiblename: trivy
-  version: 0.60.0
-  origversion: 0.60.0-1~ops2deb
+  version: 0.73.0
+  origversion: 0.73.0-1~ops2deb
   status: legacy
   maintainers:
     - ops2deb@upciti.com
@@ -38,8 +38,8 @@
   subrepo: secops
   binname: trivy
   visiblename: trivy
-  version: 0.59.1
-  origversion: 0.59.1-1~ops2deb
+  version: 0.72.0
+  origversion: 0.72.0-1~ops2deb
   status: legacy
   maintainers:
     - ops2deb@upciti.com
@@ -47,29 +47,45 @@
   subrepo: secops
   binname: trivy
   visiblename: trivy
-  version: 0.59.0
-  origversion: 0.59.0-1~ops2deb
+  version: 0.71.2
+  origversion: 0.71.2-1~ops2deb
   status: legacy
   maintainers:
     - ops2deb@upciti.com
-- repo: manjaro_unstable
-  subrepo: extra
-  srcname: trivy
+- repo: wakemeops
+  subrepo: secops
   binname: trivy
   visiblename: trivy
-  version: 0.76.2
-  origversion: 0.76.2-1
-  status: newest
-  summary: A Simple and Comprehensive Vulnerability Scanner for Containers, Suitable for CI
-  licenses:
-    - Apache-2.0
+  version: 0.71.1
+  origversion: 0.71.1-1~ops2deb
+  status: legacy
+  maintainers:
+    - ops2deb@upciti.com
+- repo: wakemeops
+  subrepo: secops
+  binname: trivy
+  visiblename: trivy
+  version: 0.71.0
+  origversion: 0.71.0-1~ops2deb
+  status: legacy
+  maintainers:
+    - ops2deb@upciti.com
+- repo: wakemeops
+  subrepo: secops
+  binname: trivy
+  visiblename: trivy
+  version: 0.70.0
+  origversion: 0.70.0-1~ops2deb
+  status: legacy
+  maintainers:
+    - ops2deb@upciti.com
 - repo: alpine_edge
   subrepo: testing
   srcname: trivy
   binname: trivy
   visiblename: trivy
-  version: 0.76.2
-  origversion: 0.76.2-r0
+  version: 0.77.0
+  origversion: 0.77.0-r0
   status: newest
   summary: Simple and comprehensive vulnerability scanner for containers
   maintainers:
@@ -115,8 +131,8 @@
   srcname: trivy
   binname: trivy
   visiblename: trivy
-  version: 0.76.2
-  origversion: 0.76.2-1
+  version: 0.77.0
+  origversion: 0.77.0-1
   status: newest
   summary: A Simple and Comprehensive Vulnerability Scanner for Containers, Suitable for CI
   licenses:
@@ -125,8 +141,8 @@
   srcname: trivy-bin
   binname: trivy-bin
   visiblename: trivy-bin
-  version: 0.76.2
-  origversion: 0.76.2-1
+  version: 0.77.0
+  origversion: 0.77.0-1
   status: newest
   summary: A Simple and Comprehensive Vulnerability Scanner for Containers, Suitable for CI
   maintainers:
@@ -148,7 +164,7 @@
 - repo: chocolatey
   binname: trivy
   visiblename: Trivy
-  version: 0.76.2
+  version: 0.77.0
   origversion: null
   status: newest
   summary: Find vulnerabilities, misconfigurations, secrets, SBOM in containers, Kubernetes, code repositories, clouds and more
@@ -159,7 +175,7 @@
     - trivy
   visiblename: trivy
   version: 0.76.1
-  origversion: 0.76.1+ds-1
+  origversion: 0.76.1+ds-2
   status: outdated
   maintainers:
     - team+pkg-go@tracker.debian.org
@@ -173,7 +189,7 @@
     - trivy
   visiblename: trivy
   version: 0.76.1
-  origversion: 0.76.1+ds-1
+  origversion: 0.76.1+ds-2
   status: outdated
   maintainers:
     - team+pkg-go@tracker.debian.org
@@ -210,22 +226,6 @@
     - Apache-2.0 AND BSD-2-Clause AND BSD-2-Clause-Views AND BSD-3-Clause AND BSL-1.0 AND ISC AND LicenseRef-Fedora-Public-Domain AND MIT AND MPL-2.0 AND OFL-1.1-RFN AND Unicode-DFS-2016 AND Unlicense AND (Apache-2.0 OR GPL-2.0-or-later)
   categories:
     - Unspecified
-- repo: fedora_39
-  subrepo: updates
-  srcname: trivy
-  binnames:
-    - trivy
-    - trivy-debuginfo
-    - trivy-debugsource
-  visiblename: trivy
-  version: 0.50.4
-  origversion: 0.50.4-1.fc39
-  status: outdated
-  summary: Vulnerability and license scanner
-  licenses:
-    - Apache-2.0 AND BSD-2-Clause AND BSD-2-Clause-Views AND BSD-3-Clause AND BSL-1.0 AND ISC AND MIT AND MPL-2.0 AND OFL-1.1-RFN AND Unicode-DFS-2016 AND Unlicense AND (Apache-2.0 OR GPL-2.0-or-later)
-  categories:
-    - Unspecified
 - repo: fedora_40
   subrepo: updates
   srcname: trivy
@@ -257,20 +257,6 @@
   categories:
     - Unspecified
 - repo: fedora_42
-  subrepo: release
-  srcname: trivy
-  binnames:
-    - trivy
-  visiblename: trivy
-  version: 0.60.0
-  origversion: 0.60.0-1.fc42
-  status: legacy
-  summary: Vulnerability and license scanner
-  licenses:
-    - Apache-2.0 AND BSD-2-Clause AND BSD-2-Clause-Views AND BSD-3-Clause AND BSL-1.0 AND ISC AND LicenseRef-Fedora-Public-Domain AND MIT AND MPL-2.0 AND OFL-1.1-RFN AND Unicode-DFS-2016 AND Unlicense AND (Apache-2.0 OR GPL-2.0-or-later)
-  categories:
-    - Unspecified
-- repo: fedora_42
   subrepo: updates
   srcname: trivy
   binnames:
@@ -286,6 +272,32 @@
     - Apache-2.0 AND BSD-2-Clause AND BSD-2-Clause-Views AND BSD-3-Clause AND BSL-1.0 AND ISC AND LicenseRef-Fedora-Public-Domain AND MIT AND MIT-0 AND MPL-2.0 AND OFL-1.1-RFN AND Unicode-DFS-2016 AND Unlicense AND (Apache-2.0 OR GPL-2.0-or-later)
   categories:
     - Unspecified
+- repo: fedora_42
+  subrepo: release
+  srcname: trivy
+  binnames:
+    - trivy
+  visiblename: trivy
+  version: 0.60.0
+  origversion: 0.60.0-1.fc42
+  status: legacy
+  summary: Vulnerability and license scanner
+  licenses:
+    - Apache-2.0 AND BSD-2-Clause AND BSD-2-Clause-Views AND BSD-3-Clause AND BSL-1.0 AND ISC AND LicenseRef-Fedora-Public-Domain AND MIT AND MPL-2.0 AND OFL-1.1-RFN AND Unicode-DFS-2016 AND Unlicense AND (Apache-2.0 OR GPL-2.0-or-later)
+  categories:
+    - Unspecified
+- repo: nix_stable_25_11
+  srcname: trivy
+  visiblename: trivy
+  version: 0.66.0
+  origversion: null
+  status: outdated
+  summary: Simple and comprehensive vulnerability scanner for containers, suitable for CI
+  maintainers:
+    - mail@fabian-affolter.ch
+    - hello+nixpkgs@j-k.io
+  licenses:
+    - Apache-2.0
 - repo: fedora_43
   subrepo: release
   srcname: trivy
@@ -382,8 +394,8 @@
   srcname: security/trivy
   binname: trivy
   visiblename: security/trivy
-  version: 0.76.2
-  origversion: 0.76.2_1
+  version: 0.77.0
+  origversion: null
   status: newest
   summary: Security scanner written in go
   maintainers:
@@ -393,7 +405,7 @@
 - repo: homebrew
   srcname: trivy
   visiblename: trivy
-  version: 0.76.2
+  version: 0.77.0
   origversion: null
   status: newest
   summary: Vulnerability scanner for container images, file systems, and Git repos
@@ -410,8 +422,8 @@
   binnames:
     - trivy
   visiblename: trivy
-  version: 0.76.0
-  origversion: 0.76.0-0kali1
+  version: 0.76.2
+  origversion: 0.76.2-0kali1
   status: outdated
   maintainers:
     - devel@kali.org
@@ -441,7 +453,7 @@
   srcname: security/trivy
   binname: trivy
   visiblename: trivy
-  version: 0.76.2
+  version: 0.77.0
   origversion: null
   status: newest
   summary: A Simple and Comprehensive Vulnerability Scanner for Containers, Suitable for CI
@@ -458,7 +470,7 @@
   visiblename: trivy
   version: 0.76.2
   origversion: 0.76.2-1
-  status: newest
+  status: outdated
   summary: A Simple and Comprehensive Vulnerability Scanner for Containers, Suitable for CI
   licenses:
     - Apache-2.0
@@ -469,6 +481,17 @@
   visiblename: trivy
   version: 0.76.2
   origversion: 0.76.2-1
+  status: outdated
+  summary: A Simple and Comprehensive Vulnerability Scanner for Containers, Suitable for CI
+  licenses:
+    - Apache-2.0
+- repo: manjaro_unstable
+  subrepo: extra
+  srcname: trivy
+  binname: trivy
+  visiblename: trivy
+  version: 0.77.0
+  origversion: 0.77.0-1
   status: newest
   summary: A Simple and Comprehensive Vulnerability Scanner for Containers, Suitable for CI
   licenses:
@@ -509,10 +532,10 @@
     - hello+nixpkgs@j-k.io
   licenses:
     - Apache-2.0
-- repo: nix_stable_25_11
+- repo: nix_stable_26_05
   srcname: trivy
   visiblename: trivy
-  version: 0.66.0
+  version: 0.72.0
   origversion: null
   status: outdated
   summary: Simple and comprehensive vulnerability scanner for containers, suitable for CI
@@ -521,10 +544,10 @@
     - hello+nixpkgs@j-k.io
   licenses:
     - Apache-2.0
-- repo: nix_stable_26_05
+- repo: nix_stable_26_11
   srcname: trivy
   visiblename: trivy
-  version: 0.72.0
+  version: 0.76.2
   origversion: null
   status: outdated
   summary: Simple and comprehensive vulnerability scanner for containers, suitable for CI
@@ -538,7 +561,7 @@
   visiblename: trivy
   version: 0.76.2
   origversion: null
-  status: newest
+  status: outdated
   summary: Simple and comprehensive vulnerability scanner for containers, suitable for CI
   maintainers:
     - mail@fabian-affolter.ch
@@ -651,23 +674,12 @@
   visiblename: trivy
   version: 0.76.2
   origversion: 0.76.2-1.1
-  status: newest
+  status: outdated
   summary: A Simple and Comprehensive Vulnerability Scanner for Containers
   licenses:
     - Apache-2.0
   categories:
     - System/Management
-- repo: parabola
-  subrepo: extra
-  srcname: trivy
-  binname: trivy
-  visiblename: trivy
-  version: 0.76.2
-  origversion: 0.76.2-1
-  status: newest
-  summary: A Simple and Comprehensive Vulnerability Scanner for Containers, Suitable for CI
-  licenses:
-    - Apache-2.0
 - repo: parrot
   subrepo: parrot/main
   srcname: trivy
@@ -739,7 +751,7 @@
   subrepo: main
   binname: trivy
   visiblename: trivy
-  version: 0.76.2
+  version: 0.77.0
   origversion: null
   status: newest
   licenses:
@@ -749,7 +761,7 @@
   visiblename: development/trivy
   version: 0.76.2
   origversion: null
-  status: newest
+  status: outdated
   maintainers:
     - boxjake.romero@protonmail.com
   categories:
@@ -769,9 +781,9 @@
   srcname: trivy
   binname: trivy
   visiblename: trivy
-  version: 0.75.0
-  origversion: 0.75.0_1
-  status: outdated
+  version: 0.77.0
+  origversion: 0.77.0_1
+  status: newest
   summary: Comprehensive vulnerability scanner for containers
   maintainers:
     - orphan@voidlinux.org
@@ -783,7 +795,7 @@
   visiblename: trivy
   version: 0.76.2
   origversion: 0.76.2-1~ops2deb
-  status: newest
+  status: outdated
   maintainers:
     - ops2deb@upciti.com
 - repo: wakemeops
@@ -792,87 +804,6 @@
   visiblename: trivy
   version: 0.76.1
   origversion: 0.76.1-1~ops2deb
-  status: legacy
-  maintainers:
-    - ops2deb@upciti.com
-- repo: wakemeops
-  subrepo: secops
-  binname: trivy
-  visiblename: trivy
-  version: 0.76.0
-  origversion: 0.76.0-1~ops2deb
-  status: legacy
-  maintainers:
-    - ops2deb@upciti.com
-- repo: wakemeops
-  subrepo: secops
-  binname: trivy
-  visiblename: trivy
-  version: 0.75.0
-  origversion: 0.75.0-1~ops2deb
-  status: legacy
-  maintainers:
-    - ops2deb@upciti.com
-- repo: wakemeops
-  subrepo: secops
-  binname: trivy
-  visiblename: trivy
-  version: 0.74.0
-  origversion: 0.74.0-1~ops2deb
-  status: legacy
-  maintainers:
-    - ops2deb@upciti.com
-- repo: wakemeops
-  subrepo: secops
-  binname: trivy
-  visiblename: trivy
-  version: 0.73.0
-  origversion: 0.73.0-1~ops2deb
-  status: legacy
-  maintainers:
-    - ops2deb@upciti.com
-- repo: wakemeops
-  subrepo: secops
-  binname: trivy
-  visiblename: trivy
-  version: 0.72.0
-  origversion: 0.72.0-1~ops2deb
-  status: legacy
-  maintainers:
-    - ops2deb@upciti.com
-- repo: wakemeops
-  subrepo: secops
-  binname: trivy
-  visiblename: trivy
-  version: 0.71.2
-  origversion: 0.71.2-1~ops2deb
-  status: legacy
-  maintainers:
-    - ops2deb@upciti.com
-- repo: wakemeops
-  subrepo: secops
-  binname: trivy
-  visiblename: trivy
-  version: 0.71.1
-  origversion: 0.71.1-1~ops2deb
-  status: legacy
-  maintainers:
-    - ops2deb@upciti.com
-- repo: wakemeops
-  subrepo: secops
-  binname: trivy
-  visiblename: trivy
-  version: 0.71.0
-  origversion: 0.71.0-1~ops2deb
-  status: legacy
-  maintainers:
-    - ops2deb@upciti.com
-- repo: wakemeops
-  subrepo: secops
-  binname: trivy
-  visiblename: trivy
-  version: 0.70.0
-  origversion: 0.70.0-1~ops2deb
   status: legacy
   maintainers:
     - ops2deb@upciti.com
@@ -1008,6 +939,60 @@
   visiblename: trivy
   version: 0.62.1
   origversion: 0.62.1-1~ops2deb
+  status: legacy
+  maintainers:
+    - ops2deb@upciti.com
+- repo: wakemeops
+  subrepo: secops
+  binname: trivy
+  visiblename: trivy
+  version: 0.62.0
+  origversion: 0.62.0-1~ops2deb
+  status: legacy
+  maintainers:
+    - ops2deb@upciti.com
+- repo: wakemeops
+  subrepo: secops
+  binname: trivy
+  visiblename: trivy
+  version: 0.61.1
+  origversion: 0.61.1-1~ops2deb
+  status: legacy
+  maintainers:
+    - ops2deb@upciti.com
+- repo: wakemeops
+  subrepo: secops
+  binname: trivy
+  visiblename: trivy
+  version: 0.61.0
+  origversion: 0.61.0-1~ops2deb
+  status: legacy
+  maintainers:
+    - ops2deb@upciti.com
+- repo: wakemeops
+  subrepo: secops
+  binname: trivy
+  visiblename: trivy
+  version: 0.60.0
+  origversion: 0.60.0-1~ops2deb
+  status: legacy
+  maintainers:
+    - ops2deb@upciti.com
+- repo: wakemeops
+  subrepo: secops
+  binname: trivy
+  visiblename: trivy
+  version: 0.59.1
+  origversion: 0.59.1-1~ops2deb
+  status: legacy
+  maintainers:
+    - ops2deb@upciti.com
+- repo: wakemeops
+  subrepo: secops
+  binname: trivy
+  visiblename: trivy
+  version: 0.59.0
+  origversion: 0.59.0-1~ops2deb
   status: legacy
   maintainers:
     - ops2deb@upciti.com
