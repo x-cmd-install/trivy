@@ -12,11 +12,11 @@ x install trivy
 
 ## Code insight
 
-Total: **460,841** lines of code across **2263** files in the top 5 languages.
+Total: **460,844** lines of code across **2263** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Go | 258,178 | 11,929 | 27,365 | 1657 |
+| Go | 258,181 | 11,929 | 27,365 | 1657 |
 | Json | 176,674 | 0 | 5 | 259 |
 | Svg | 9,742 | 6 | 0 | 6 |
 | Yaml | 9,071 | 197 | 610 | 239 |
@@ -49,27 +49,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-13 | 0 | 43 | 82 | 16 | 21 | 0 |
-| last60d | 2026-10-14 | 0 | 106 | 128 | 42 | 31 | 0 |
-| 90d | 2026-09-14 | 0 | 154 | 147 | 49 | 39 | 0 |
-| last180d | 2026-06-16 | 0 | 293 | 163 | 95 | 42 | 0 |
-| 360d | 2025-12-18 | 0 | 534 | 171 | 183 | 54 | 0 |
-| last720d | 2024-12-23 | 0 | 1161 | 171 | 428 | 80 | 0 |
-
-## Distribution status
-
-Reported by **150** distros on [repology.org](https://repology.org/project/trivy). **13** are ✅ on the latest upstream release, **31** are ⚠️ on an older version.
-
-| Distro | Version | Status |
-|--------|---------|--------|
-| Debian unstable | `0.76.1` | ⚠️ outdated |
-| Arch | `0.77.0` | ✅ latest |
-| Homebrew | `0.77.0` | ✅ latest |
-| Fedora rawhide | `0.69.3` | ⚠️ outdated |
-| Nix unstable | `0.77.0` | ✅ latest |
-| Void | `0.77.0` | ✅ latest |
-| Alpine edge | `0.77.0` | ✅ latest |
-| openSUSE Tumbleweed | `0.76.2` | ⚠️ outdated |
+| 30d | 2026-11-14 | 0 | 43 | 81 | 17 | 22 | 0 |
+| last60d | 2026-10-15 | 0 | 102 | 128 | 43 | 32 | 0 |
+| 90d | 2026-09-15 | 0 | 153 | 147 | 48 | 40 | 0 |
+| last180d | 2026-06-17 | 0 | 291 | 162 | 96 | 43 | 0 |
+| 360d | 2025-12-19 | 0 | 534 | 170 | 183 | 55 | 0 |
+| last720d | 2024-12-24 | 0 | 1158 | 170 | 429 | 81 | 0 |
 
 ## Improve this data
 
@@ -80,4 +65,4 @@ Install metadata for trivy lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261213.yml` · 2026-12-13T14:55:49Z._
+_Snapshot: `data/card/261214.yml` · 2026-12-14T16:23:10Z._
