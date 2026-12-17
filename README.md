@@ -49,12 +49,27 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-16 | 0 | 46 | 91 | 17 | 22 | 0 |
-| last60d | 2026-10-17 | 0 | 106 | 136 | 41 | 32 | 0 |
-| 90d | 2026-09-17 | 0 | 157 | 155 | 48 | 39 | 0 |
-| last180d | 2026-06-19 | 0 | 290 | 171 | 94 | 43 | 0 |
-| 360d | 2025-12-21 | 0 | 541 | 179 | 184 | 54 | 0 |
-| last720d | 2024-12-26 | 0 | 1161 | 179 | 426 | 80 | 0 |
+| 30d | 2026-11-17 | 0 | 38 | 97 | 13 | 22 | 0 |
+| last60d | 2026-10-18 | 0 | 105 | 145 | 41 | 32 | 0 |
+| 90d | 2026-09-18 | 0 | 157 | 164 | 47 | 39 | 0 |
+| last180d | 2026-06-20 | 0 | 290 | 180 | 94 | 43 | 0 |
+| 360d | 2025-12-22 | 0 | 539 | 188 | 183 | 54 | 0 |
+| last720d | 2024-12-27 | 0 | 1160 | 188 | 426 | 80 | 0 |
+
+## Distribution status
+
+Reported by **150** distros on [repology.org](https://repology.org/project/trivy). **14** are ✅ on the latest upstream release, **30** are ⚠️ on an older version.
+
+| Distro | Version | Status |
+|--------|---------|--------|
+| Debian unstable | `0.76.1` | ⚠️ outdated |
+| Arch | `0.77.0` | ✅ latest |
+| Homebrew | `0.77.0` | ✅ latest |
+| Fedora rawhide | `0.69.3` | ⚠️ outdated |
+| Nix unstable | `0.77.0` | ✅ latest |
+| Void | `0.77.0` | ✅ latest |
+| Alpine edge | `0.77.0` | ✅ latest |
+| openSUSE Tumbleweed | `0.77.0` | ✅ latest |
 
 ## Improve this data
 
@@ -65,4 +80,4 @@ Install metadata for trivy lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261216.yml` · 2026-12-16T16:18:55Z._
+_Snapshot: `data/card/261217.yml` · 2026-12-17T08:33:47Z._
