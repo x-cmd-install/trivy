@@ -12,11 +12,11 @@ x install trivy
 
 ## Code insight
 
-Total: **461,653** lines of code across **2264** files in the top 5 languages.
+Total: **462,008** lines of code across **2264** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Go | 258,990 | 12,001 | 27,438 | 1658 |
+| Go | 259,345 | 12,030 | 27,449 | 1658 |
 | Json | 176,674 | 0 | 5 | 259 |
 | Svg | 9,742 | 6 | 0 | 6 |
 | Yaml | 9,071 | 197 | 610 | 239 |
@@ -49,16 +49,16 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-17 | 0 | 38 | 97 | 13 | 22 | 0 |
-| last60d | 2026-10-18 | 0 | 105 | 145 | 41 | 32 | 0 |
-| 90d | 2026-09-18 | 0 | 157 | 164 | 47 | 39 | 0 |
-| last180d | 2026-06-20 | 0 | 290 | 180 | 94 | 43 | 0 |
-| 360d | 2025-12-22 | 0 | 539 | 188 | 183 | 54 | 0 |
-| last720d | 2024-12-27 | 0 | 1160 | 188 | 426 | 80 | 0 |
+| 30d | 2026-11-18 | 0 | 38 | 93 | 13 | 22 | 0 |
+| last60d | 2026-10-19 | 0 | 106 | 143 | 40 | 31 | 0 |
+| 90d | 2026-09-19 | 0 | 161 | 162 | 47 | 39 | 0 |
+| last180d | 2026-06-21 | 0 | 294 | 177 | 94 | 43 | 0 |
+| 360d | 2025-12-23 | 0 | 541 | 186 | 182 | 53 | 0 |
+| last720d | 2024-12-28 | 0 | 1164 | 186 | 425 | 80 | 0 |
 
 ## Distribution status
 
-Reported by **150** distros on [repology.org](https://repology.org/project/trivy). **14** are ✅ on the latest upstream release, **30** are ⚠️ on an older version.
+Reported by **150** distros on [repology.org](https://repology.org/project/trivy). **15** are ✅ on the latest upstream release, **29** are ⚠️ on an older version.
 
 | Distro | Version | Status |
 |--------|---------|--------|
@@ -80,4 +80,4 @@ Install metadata for trivy lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261217.yml` · 2026-12-17T08:33:47Z._
+_Snapshot: `data/card/261218.yml` · 2026-12-18T06:18:05Z._
