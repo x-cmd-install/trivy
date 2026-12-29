@@ -12,12 +12,12 @@ x install trivy
 
 ## Code insight
 
-Total: **469,604** lines of code across **2287** files in the top 5 languages.
+Total: **469,916** lines of code across **2288** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Go | 262,719 | 12,312 | 27,695 | 1666 |
-| Json | 180,855 | 0 | 5 | 274 |
+| Go | 263,027 | 12,323 | 27,722 | 1667 |
+| Json | 180,859 | 0 | 5 | 274 |
 | Svg | 9,742 | 6 | 0 | 6 |
 | Yaml | 9,111 | 200 | 613 | 239 |
 | Xml | 2,623 | 18 | 388 | 102 |
@@ -49,12 +49,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-28 | 0 | 37 | 87 | 13 | 22 | 0 |
-| last60d | 2026-10-29 | 0 | 99 | 150 | 40 | 40 | 0 |
-| 90d | 2026-09-29 | 0 | 163 | 177 | 51 | 48 | 0 |
-| last180d | 2026-07-01 | 0 | 301 | 196 | 94 | 53 | 0 |
-| 360d | 2026-01-02 | 0 | 551 | 205 | 185 | 63 | 0 |
-| last720d | 2025-01-07 | 0 | 1175 | 205 | 428 | 90 | 0 |
+| 30d | 2026-11-29 | 0 | 40 | 87 | 16 | 27 | 0 |
+| last60d | 2026-10-30 | 0 | 102 | 149 | 41 | 45 | 0 |
+| 90d | 2026-09-30 | 0 | 167 | 176 | 54 | 53 | 0 |
+| last180d | 2026-07-02 | 0 | 303 | 196 | 97 | 58 | 0 |
+| 360d | 2026-01-03 | 0 | 555 | 205 | 188 | 68 | 0 |
+| last720d | 2025-01-08 | 0 | 1176 | 205 | 427 | 95 | 0 |
 
 ## Improve this data
 
@@ -65,4 +65,4 @@ Install metadata for trivy lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261228.yml` · 2026-12-28T07:48:45Z._
+_Snapshot: `data/card/261229.yml` · 2026-12-29T07:53:13Z._
